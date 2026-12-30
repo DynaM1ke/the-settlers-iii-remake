@@ -78,15 +78,15 @@
     "env:verify:production": "bun scripts/verify-production-env.ts"
   },
   "dependencies": {
-    "@stacksjs/actions": "0.76.27",
-    "@stacksjs/config": "0.76.27",
-    "@stacksjs/env": "0.76.27",
-    "@stacksjs/http": "0.76.27",
-    "@stacksjs/path": "0.76.27",
-    "@stacksjs/storage": "0.76.27",
+    "@stacksjs/actions": "0.76.32",
+    "@stacksjs/config": "0.76.32",
+    "@stacksjs/env": "0.76.32",
+    "@stacksjs/http": "0.76.32",
+    "@stacksjs/path": "0.76.32",
+    "@stacksjs/storage": "0.76.32",
     "@stacksjs/stx": "0.2.1099",
-    "craft-native": "0.0.617",
-    "stacks": "0.76.27",
+    "craft-native": "0.0.618",
+    "stacks": "0.76.32",
     "ts-pantry": "^0.11.239"
   },
   "workspaces": [
@@ -104,10 +104,10 @@
   },
   "devDependencies": {
     "@stacksjs/components": "0.2.1099",
-    "@stacksjs/testing": "0.76.27",
-    "@stacksjs/ts-png": "0.1.10",
+    "@stacksjs/testing": "0.76.32",
+    "@stacksjs/ts-png": "0.1.11",
     "@stacksjs/ts-webp": "0.1.7",
-    "better-dx": "^0.2.38",
+    "better-dx": "^0.2.47",
     "bun-plugin-stx": "0.2.1099"
   },
   "author": "Chris <chris@stacksjs.com>",
